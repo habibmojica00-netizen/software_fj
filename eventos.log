@@ -1,0 +1,49 @@
+2026-11-04 15:22:14,602 | INFO     | 1. Registrar cliente válido (Ana Pérez) -> OK
+2026-11-04 15:22:14,605 | INFO     | Operación finalizada: 1. Registrar cliente válido (Ana Pérez)
+2026-11-04 15:22:14,605 | ERROR    | 2. Registrar cliente con correo inválido -> ClienteInvalidoError: Correo inválido: 'luis-correo'.
+2026-11-04 15:22:14,605 | INFO     | Operación finalizada: 2. Registrar cliente con correo inválido
+2026-11-04 15:22:14,605 | ERROR    | 3. Registrar cliente con documento no numérico -> ClienteInvalidoError: El documento debe ser numérico: 'ABC123'.
+2026-11-04 15:22:14,605 | ERROR    |    causa original: ValueError: invalid literal for int() with base 10: 'ABC123'
+2026-11-04 15:22:14,605 | INFO     | Operación finalizada: 3. Registrar cliente con documento no numérico
+2026-11-04 15:22:14,605 | INFO     | 4. Registrar cliente válido (Luis Gómez) -> OK
+2026-11-04 15:22:14,605 | INFO     | Operación finalizada: 4. Registrar cliente válido (Luis Gómez)
+2026-11-04 15:22:14,605 | INFO     | 5. Crear servicio: sala de reuniones -> OK
+2026-11-04 15:22:14,613 | INFO     | Operación finalizada: 5. Crear servicio: sala de reuniones
+2026-11-04 15:22:14,613 | INFO     | 6. Crear servicio: alquiler de proyectores -> OK
+2026-11-04 15:22:14,613 | INFO     | Operación finalizada: 6. Crear servicio: alquiler de proyectores
+2026-11-04 15:22:14,613 | ERROR    | 7. Crear asesoría con nivel inexistente -> ServicioInvalidoError: Nivel desconocido 'experto'. Use junior o senior.
+2026-11-04 15:22:14,614 | INFO     | Operación finalizada: 7. Crear asesoría con nivel inexistente
+2026-11-04 15:22:14,614 | INFO     | 7b. Crear asesoría senior válida -> OK
+2026-11-04 15:22:14,614 | INFO     | Operación finalizada: 7b. Crear asesoría senior válida
+2026-11-04 15:22:14,614 | INFO     | Reserva R001 procesada. Costo total: $178,500.00
+2026-11-04 15:22:14,614 | INFO     | Fin de procesamiento de reserva R001 (estado: Pendiente)
+2026-11-04 15:22:14,616 | INFO     | Reserva R001 CONFIRMADA.
+2026-11-04 15:22:14,616 | INFO     | 8. Reserva exitosa de sala (3 h) -> OK
+2026-11-04 15:22:14,616 | INFO     | Operación finalizada: 8. Reserva exitosa de sala (3 h)
+2026-11-04 15:22:14,616 | INFO     | Fin de procesamiento de reserva R002 (estado: Fallida)
+2026-11-04 15:22:14,616 | ERROR    | 9. Reserva con duración inválida (20 h) -> ReservaInvalidaError: Reserva R002 inválida: Una sala se reserva entre 1 y 12 horas.
+2026-11-04 15:22:14,618 | ERROR    |    causa original: ServicioInvalidoError: Una sala se reserva entre 1 y 12 horas.
+2026-11-04 15:22:14,618 | INFO     | Operación finalizada: 9. Reserva con duración inválida (20 h)
+2026-11-04 15:22:14,618 | INFO     | Fin de procesamiento de reserva R003 (estado: Fallida)
+2026-11-04 15:22:14,618 | ERROR    | 10. Reserva de servicio no disponible -> ServicioNoDisponibleError: El servicio 'Sala Auditorio' no está disponible.
+2026-11-04 15:22:14,618 | INFO     | Operación finalizada: 10. Reserva de servicio no disponible
+2026-11-04 15:22:14,619 | INFO     | Reserva R004 procesada. Costo total: $240,975.00
+2026-11-04 15:22:14,619 | INFO     | Fin de procesamiento de reserva R004 (estado: Pendiente)
+2026-11-04 15:22:14,619 | INFO     | Reserva R004 CONFIRMADA.
+2026-11-04 15:22:14,619 | INFO     | 11. Reserva de equipos con descuento del 10 % -> OK
+2026-11-04 15:22:14,619 | INFO     | Operación finalizada: 11. Reserva de equipos con descuento del 10 %
+2026-11-04 15:22:14,620 | INFO     | Fin de procesamiento de reserva R005 (estado: Fallida)
+2026-11-04 15:22:14,621 | ERROR    | 12. Reserva con descuento inconsistente (150 %) -> CalculoInconsistenteError: Impuesto (0.19) o descuento (1.5) fuera de rango.
+2026-11-04 15:22:14,621 | INFO     | Operación finalizada: 12. Reserva con descuento inconsistente (150 %)
+2026-11-04 15:22:14,621 | INFO     | Reserva R006 procesada. Costo total: $285,600.00
+2026-11-04 15:22:14,621 | INFO     | Fin de procesamiento de reserva R006 (estado: Pendiente)
+2026-11-04 15:22:14,622 | INFO     | Reserva R006 CONFIRMADA.
+2026-11-04 15:22:14,622 | INFO     | 13. Reserva de asesoría senior (2 h) -> OK
+2026-11-04 15:22:14,623 | INFO     | Operación finalizada: 13. Reserva de asesoría senior (2 h)
+2026-11-04 15:22:14,625 | INFO     | Reserva R006 CANCELADA.
+2026-11-04 15:22:14,625 | INFO     | 14. Cancelar reserva existente -> OK
+2026-11-04 15:22:14,625 | INFO     | Operación finalizada: 14. Cancelar reserva existente
+2026-11-04 15:22:14,625 | ERROR    | 15. Cancelar de nuevo (operación no permitida) -> OperacionNoPermitidaError: No se puede cancelar una reserva cancelada.
+2026-11-04 15:22:14,625 | INFO     | Operación finalizada: 15. Cancelar de nuevo (operación no permitida)
+2026-11-04 15:22:14,628 | ERROR    | 16. Reserva con cliente inexistente (None) -> ReservaInvalidaError: La reserva requiere un Cliente válido.
+2026-11-04 15:22:14,628 | INFO     | Operación finalizada: 16. Reserva con cliente inexistente (None)
